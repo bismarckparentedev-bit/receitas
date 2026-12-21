@@ -1,0 +1,19 @@
+{
+  "id": "/index.html",
+  "name": "Receitas",
+  "short_name": "Receitas",
+  "description": "Caderno de receitas com modo cozinhar, cronômetros e planejamento de eventos",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6ecd8",
+  "theme_color": "#b93b1f",
+  "lang": "pt-BR",
+  "categories": ["food", "lifestyle"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
