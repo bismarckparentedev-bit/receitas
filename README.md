@@ -27,3 +27,5 @@ Abra `http://127.0.0.1:8766/index.html`. No Chrome do Android, abra o menu e esc
 - `manifest.json` e `icon-*.png`: dados da instalação como app
 
 Os dados ficam no `localStorage` do navegador (chave `rc`). Há um botão para carregar receitas de exemplo na tela inicial.
+
+Licença: [MIT](LICENSE).
